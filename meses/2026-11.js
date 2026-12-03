@@ -1,6 +1,6 @@
 window.__PPP_MESES__ = window.__PPP_MESES__ || {};
 /* GENERADO AUTOMATICAMENTE por robot-actualizar-web.ps1 - NO EDITAR A MANO
-   Ultima actualizacion: 2026-12-02 04:55 */
+   Ultima actualizacion: 2026-12-03 09:33 */
 window.__PPP_CONFIG_MES__ = {
   SHEET_CSV_URL: "",
   umbrales: { bueno: 90, medio: 75 },
@@ -343,7 +343,7 @@ window.__PPP_MESES__["2026-11"] = { registros: [
 ,{"fecha":"2026-11-23","fletero":"Javier Sotelo","zona":"","repartos":1,"entregas_asignadas":51,"entregas_realizadas":47,"cartones_a_retornar":37,"cartones_retornados":21,"clientes":23,"fuera_ruta":1,"sin_ruta":1,"unidades_entregadas":1549,"plata_facturada":3996528,"plata_rechazada":119305}
 ,{"fecha":"2026-11-23","fletero":"Leandro Sanchez","zona":"","repartos":1,"entregas_asignadas":65,"entregas_realizadas":64,"cartones_a_retornar":72,"cartones_retornados":30,"clientes":30,"fuera_ruta":2,"sin_ruta":1,"unidades_entregadas":1967,"plata_facturada":5106536,"plata_rechazada":245975}
 ,{"fecha":"2026-11-23","fletero":"Lucas Calvo","zona":"","repartos":1,"entregas_asignadas":6,"entregas_realizadas":6,"cartones_a_retornar":0,"cartones_retornados":0,"clientes":8,"fuera_ruta":4,"sin_ruta":0,"unidades_entregadas":6,"plata_facturada":1,"plata_rechazada":0}
-,{"fecha":"2026-11-23","fletero":"Lucas Guiering","zona":"","repartos":1,"entregas_asignadas":43,"entregas_realizadas":39,"cartones_a_retornar":78,"cartones_retornados":68,"clientes":29,"fuera_ruta":2,"sin_ruta":1,"unidades_entregadas":1951,"plata_facturada":5399888,"plata_rechazada":224163}
+,{"fecha":"2026-11-23","fletero":"Lucas Guiering","zona":"","repartos":1,"entregas_asignadas":43,"entregas_realizadas":39,"cartones_a_retornar":78,"cartones_retornados":68,"clientes":29,"fuera_ruta":3,"sin_ruta":1,"unidades_entregadas":1951,"plata_facturada":5399888,"plata_rechazada":224163}
 ,{"fecha":"2026-11-23","fletero":"Lucas Matias Rodriguez","zona":"","repartos":1,"entregas_asignadas":60,"entregas_realizadas":57,"cartones_a_retornar":50,"cartones_retornados":30,"clientes":34,"fuera_ruta":0,"sin_ruta":1,"unidades_entregadas":1976,"plata_facturada":5265831,"plata_rechazada":177911}
 ,{"fecha":"2026-11-23","fletero":"Matias Amaya","zona":"","repartos":1,"entregas_asignadas":31,"entregas_realizadas":31,"cartones_a_retornar":51,"cartones_retornados":26,"clientes":19,"fuera_ruta":0,"sin_ruta":1,"unidades_entregadas":2262,"plata_facturada":4751086,"plata_rechazada":0}
 ,{"fecha":"2026-11-23","fletero":"Maximiliano Pinazo","zona":"","repartos":1,"entregas_asignadas":3,"entregas_realizadas":2,"cartones_a_retornar":0,"cartones_retornados":0,"clientes":7,"fuera_ruta":1,"sin_ruta":0,"unidades_entregadas":2,"plata_facturada":0,"plata_rechazada":0}
@@ -457,7 +457,7 @@ window.__PPP_MESES__["2026-11"] = { registros: [
 ,{"fecha":"2026-11-30","fletero":"Guillermo Guzman","zona":"","repartos":1,"entregas_asignadas":40,"entregas_realizadas":39,"cartones_a_retornar":41,"cartones_retornados":41,"clientes":25,"fuera_ruta":1,"sin_ruta":1,"unidades_entregadas":1393,"plata_facturada":3281050,"plata_rechazada":31111}
 ,{"fecha":"2026-11-30","fletero":"Hector Roldan","zona":"","repartos":1,"entregas_asignadas":38,"entregas_realizadas":33,"cartones_a_retornar":34,"cartones_retornados":15,"clientes":27,"fuera_ruta":8,"sin_ruta":1,"unidades_entregadas":941,"plata_facturada":2354893,"plata_rechazada":166543}
 ,{"fecha":"2026-11-30","fletero":"Javier Sotelo","zona":"","repartos":1,"entregas_asignadas":64,"entregas_realizadas":60,"cartones_a_retornar":70,"cartones_retornados":30,"clientes":34,"fuera_ruta":3,"sin_ruta":1,"unidades_entregadas":1551,"plata_facturada":3692316,"plata_rechazada":134708}
-,{"fecha":"2026-11-30","fletero":"Julio Moran","zona":"","repartos":3,"entregas_asignadas":109,"entregas_realizadas":101,"cartones_a_retornar":56,"cartones_retornados":50,"clientes":97,"fuera_ruta":57,"sin_ruta":1,"unidades_entregadas":2581,"plata_facturada":12006923,"plata_rechazada":668143}
+,{"fecha":"2026-11-30","fletero":"Julio Moran","zona":"","repartos":3,"entregas_asignadas":109,"entregas_realizadas":101,"cartones_a_retornar":56,"cartones_retornados":50,"clientes":97,"fuera_ruta":58,"sin_ruta":1,"unidades_entregadas":2581,"plata_facturada":12006923,"plata_rechazada":668143}
 ,{"fecha":"2026-11-30","fletero":"Leandro Sanchez","zona":"","repartos":1,"entregas_asignadas":57,"entregas_realizadas":55,"cartones_a_retornar":49,"cartones_retornados":35,"clientes":22,"fuera_ruta":2,"sin_ruta":1,"unidades_entregadas":1731,"plata_facturada":4415435,"plata_rechazada":142610}
 ,{"fecha":"2026-11-30","fletero":"Lucas Matias Rodriguez","zona":"","repartos":1,"entregas_asignadas":47,"entregas_realizadas":41,"cartones_a_retornar":37,"cartones_retornados":20,"clientes":27,"fuera_ruta":0,"sin_ruta":1,"unidades_entregadas":1435,"plata_facturada":3361964,"plata_rechazada":118753}
 ,{"fecha":"2026-11-30","fletero":"Matias Amaya","zona":"","repartos":1,"entregas_asignadas":33,"entregas_realizadas":31,"cartones_a_retornar":47,"cartones_retornados":29,"clientes":24,"fuera_ruta":1,"sin_ruta":1,"unidades_entregadas":1486,"plata_facturada":3131600,"plata_rechazada":22727}
