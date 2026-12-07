@@ -1,75 +1,59 @@
 {
     "2026-12":  {
-                    "boletasEnt":  4126,
-                    "boletasSac":  4272,
-                    "efGeneral":  97,
+                    "boletasEnt":  5020,
+                    "boletasSac":  5247,
+                    "efGeneral":  96,
                     "fleteros":  24,
-                    "clientesEnt":  2053,
+                    "clientesEnt":  2507,
                     "cartonGeneral":  60,
-                    "clientesSac":  2092,
-                    "repartos":  98,
+                    "clientesSac":  2559,
+                    "repartos":  121,
                     "premiosTotal":  0,
                     "ranking":  [
                                     {
-                                        "nombre":  "Rodrigo Calo",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  100,
-                                        "efC":  65,
-                                        "premio":  0
-                                    },
-                                    {
                                         "nombre":  "Lucas Calvo",
-                                        "repartos":  2,
-                                        "asist":  9,
+                                        "repartos":  3,
+                                        "asist":  13,
                                         "efE":  100,
                                         "efC":  null,
                                         "premio":  0
                                     },
                                     {
                                         "nombre":  "Matias Amaya",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  100,
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  99,
                                         "efC":  54,
                                         "premio":  0
                                     },
                                     {
-                                        "nombre":  "Leandro Sanchez",
-                                        "repartos":  4,
-                                        "asist":  17,
+                                        "nombre":  "Jonathan Pinazo",
+                                        "repartos":  6,
+                                        "asist":  26,
                                         "efE":  99,
-                                        "efC":  58,
+                                        "efC":  null,
                                         "premio":  0
                                     },
                                     {
-                                        "nombre":  "Guillermo Guzman",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  98,
-                                        "efC":  98,
+                                        "nombre":  "Rodrigo Calo",
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  99,
+                                        "efC":  65,
                                         "premio":  0
                                     },
                                     {
                                         "nombre":  "Gabriel Flores",
-                                        "repartos":  4,
-                                        "asist":  17,
+                                        "repartos":  5,
+                                        "asist":  22,
                                         "efE":  98,
                                         "efC":  42,
                                         "premio":  0
                                     },
                                     {
-                                        "nombre":  "Julio Moran",
+                                        "nombre":  "Hector Roldan",
                                         "repartos":  4,
                                         "asist":  17,
-                                        "efE":  98,
-                                        "efC":  93,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Hector Roldan",
-                                        "repartos":  3,
-                                        "asist":  13,
                                         "efE":  98,
                                         "efC":  64,
                                         "premio":  0
@@ -83,43 +67,51 @@
                                         "premio":  0
                                     },
                                     {
-                                        "nombre":  "David Alvarez",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  98,
-                                        "efC":  77,
+                                        "nombre":  "Guillermo Guzman",
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  97,
+                                        "efC":  98,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Julio Moran",
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  97,
+                                        "efC":  93,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Leandro Sanchez",
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  97,
+                                        "efC":  58,
                                         "premio":  0
                                     },
                                     {
                                         "nombre":  "Carlos Crespo",
                                         "repartos":  5,
                                         "asist":  22,
-                                        "efE":  98,
+                                        "efE":  97,
                                         "efC":  80,
                                         "premio":  0
                                     },
                                     {
                                         "nombre":  "Pablo Moyano",
-                                        "repartos":  3,
-                                        "asist":  13,
-                                        "efE":  97,
+                                        "repartos":  4,
+                                        "asist":  17,
+                                        "efE":  96,
                                         "efC":  59,
                                         "premio":  0
                                     },
                                     {
-                                        "nombre":  "Jonathan Pinazo",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  97,
-                                        "efC":  null,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Maximiliano Pinazo",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  97,
-                                        "efC":  null,
+                                        "nombre":  "David Alvarez",
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  96,
+                                        "efC":  77,
                                         "premio":  0
                                     },
                                     {
@@ -131,34 +123,58 @@
                                         "premio":  0
                                     },
                                     {
-                                        "nombre":  "Nicolas Oviedo",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  96,
-                                        "efC":  43,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Ruben Salvatierra",
-                                        "repartos":  5,
-                                        "asist":  22,
+                                        "nombre":  "Maximiliano Pinazo",
+                                        "repartos":  6,
+                                        "asist":  26,
                                         "efE":  95,
                                         "efC":  null,
                                         "premio":  0
                                     },
                                     {
-                                        "nombre":  "Javier Sotelo",
-                                        "repartos":  4,
-                                        "asist":  17,
+                                        "nombre":  "Nicolas Oviedo",
+                                        "repartos":  5,
+                                        "asist":  22,
                                         "efE":  95,
+                                        "efC":  43,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Lucas Matias Rodriguez",
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  94,
+                                        "efC":  54,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Diego Olaizola",
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  94,
+                                        "efC":  53,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Javier Sotelo",
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  94,
                                         "efC":  47,
                                         "premio":  0
                                     },
                                     {
                                         "nombre":  "Claudio Ponce",
-                                        "repartos":  6,
-                                        "asist":  26,
-                                        "efE":  95,
+                                        "repartos":  8,
+                                        "asist":  35,
+                                        "efE":  93,
+                                        "efC":  null,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Ruben Salvatierra",
+                                        "repartos":  7,
+                                        "asist":  30,
+                                        "efE":  93,
                                         "efC":  null,
                                         "premio":  0
                                     },
@@ -166,45 +182,29 @@
                                         "nombre":  "Daniel Mendoza",
                                         "repartos":  4,
                                         "asist":  17,
-                                        "efE":  94,
+                                        "efE":  93,
                                         "efC":  39,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Lucas Matias Rodriguez",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  94,
-                                        "efC":  54,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Diego Olaizola",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  94,
-                                        "efC":  53,
                                         "premio":  0
                                     },
                                     {
                                         "nombre":  "Cristian Carrizo",
                                         "repartos":  6,
                                         "asist":  26,
-                                        "efE":  93,
+                                        "efE":  91,
                                         "efC":  37,
                                         "premio":  0
                                     },
                                     {
                                         "nombre":  "Carlos Guillermo Escudero",
-                                        "repartos":  4,
-                                        "asist":  17,
-                                        "efE":  92,
+                                        "repartos":  5,
+                                        "asist":  22,
+                                        "efE":  89,
                                         "efC":  null,
                                         "premio":  0
                                     }
                                 ],
-                    "plataRech":  8381187,
-                    "actualizado":  "2026-12-04"
+                    "plataRech":  12025495,
+                    "actualizado":  "2026-12-07"
                 },
     "2026-11":  {
                     "boletasEnt":  20064,
