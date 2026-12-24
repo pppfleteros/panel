@@ -1,12 +1,12 @@
 {
     "2026-12":  {
-                    "boletasEnt":  17402,
+                    "boletasEnt":  17395,
                     "boletasSac":  18556,
                     "efGeneral":  94,
                     "fleteros":  24,
-                    "clientesEnt":  9272,
+                    "clientesEnt":  9325,
                     "cartonGeneral":  56,
-                    "clientesSac":  9599,
+                    "clientesSac":  9652,
                     "repartos":  443,
                     "premiosTotal":  250000,
                     "ranking":  [
@@ -139,12 +139,12 @@
                                         "premio":  0
                                     },
                                     {
-                                        "nombre":  "Carlos Guillermo Escudero",
-                                        "repartos":  19,
-                                        "asist":  83,
+                                        "nombre":  "Maximiliano Pinazo",
+                                        "repartos":  20,
+                                        "asist":  87,
                                         "efE":  92,
-                                        "efC":  36,
-                                        "premio":  0
+                                        "efC":  75,
+                                        "premio":  150000
                                     },
                                     {
                                         "nombre":  "Julio Moran",
@@ -171,20 +171,20 @@
                                         "premio":  50000
                                     },
                                     {
+                                        "nombre":  "Carlos Guillermo Escudero",
+                                        "repartos":  19,
+                                        "asist":  83,
+                                        "efE":  91,
+                                        "efC":  36,
+                                        "premio":  0
+                                    },
+                                    {
                                         "nombre":  "Ruben Salvatierra",
                                         "repartos":  23,
                                         "asist":  100,
                                         "efE":  91,
                                         "efC":  null,
                                         "premio":  50000
-                                    },
-                                    {
-                                        "nombre":  "Maximiliano Pinazo",
-                                        "repartos":  20,
-                                        "asist":  87,
-                                        "efE":  91,
-                                        "efC":  75,
-                                        "premio":  150000
                                     },
                                     {
                                         "nombre":  "Cristian Carrizo",
@@ -203,8 +203,8 @@
                                         "premio":  0
                                     }
                                 ],
-                    "plataRech":  64150504,
-                    "actualizado":  "2026-12-23"
+                    "plataRech":  64405449,
+                    "actualizado":  "2026-12-24"
                 },
     "2026-11":  {
                     "boletasEnt":  20001,
