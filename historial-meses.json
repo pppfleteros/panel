@@ -4,9 +4,9 @@
                     "boletasSac":  18556,
                     "efGeneral":  94,
                     "fleteros":  24,
-                    "clientesEnt":  9325,
+                    "clientesEnt":  9332,
                     "cartonGeneral":  56,
-                    "clientesSac":  9652,
+                    "clientesSac":  9659,
                     "repartos":  443,
                     "premiosTotal":  250000,
                     "ranking":  [
@@ -204,7 +204,7 @@
                                     }
                                 ],
                     "plataRech":  64405449,
-                    "actualizado":  "2026-12-24"
+                    "actualizado":  "2026-12-25"
                 },
     "2026-11":  {
                     "boletasEnt":  20001,
