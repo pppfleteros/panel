@@ -1256,5 +1256,21 @@
                                 ],
                     "plataRech":  87319446,
                     "actualizado":  "2026-11-10"
+                },
+    "2027-01":  {
+                    "boletasEnt":  0,
+                    "boletasSac":  0,
+                    "efGeneral":  0,
+                    "fleteros":  0,
+                    "clientesEnt":  9,
+                    "cartonGeneral":  0,
+                    "clientesSac":  9,
+                    "repartos":  0,
+                    "premiosTotal":  0,
+                    "ranking":  [
+
+                                ],
+                    "plataRech":  0,
+                    "actualizado":  "2027-01-01"
                 }
 }
